@@ -1,0 +1,33 @@
+{
+ "n": 4707,
+ "name": "Dramaturgy Chronicler",
+ "function": "dramaturgy chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ff6e6e",
+ "layout": "proscenium",
+ "port": 47070,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (scenes)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 24 h44 l14 14 v58 H34 Z M78 24 v14 h14\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 52 h34 M46 66 h34 M46 80 h22\" stroke=\"#ff6e6e\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
